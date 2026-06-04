@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Classifier Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+        .header { background: #2c3e50; color: white; padding: 20px; border-radius: 8px; }
+        .dashboard { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .card { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 20px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎫 Ticket Classifier Dashboard</h1>
+        <p>Real-time monitoring and analytics</p>
+    </div>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Classification Stats</h3>
+            <p>Tickets processed today: <span id="processed">0</span></p>
+        </div>
+
+        <div class="card">
+            <h3>Model Performance</h3>
+            <p>Accuracy: <span id="accuracy">--</span>%</p>
+        </div>
+    </div>
+</body>
+</html>
